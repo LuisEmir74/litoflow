@@ -1,0 +1,57 @@
+**Situation**
+Lito Impresores JM es una empresa colombiana de litografía y diseño gráfico que requiere una página web institucional para presentar sus servicios, transmitir su identidad de marca y facilitar la interacción con potenciales clientes.
+
+**Task**
+Desarrollar un sitio web profesional, atractivo y funcional que presente de manera integral los servicios de Lito Impresores JM, destacando su propuesta de valor, servicios y facilidad de contacto.
+
+**Objective**
+Crear una plataforma digital que convierta visitantes en clientes, comunicando la calidad, creatividad y profesionalismo de Lito Impresores JM mediante una experiencia web intuitiva y emocionalmente conectada.
+
+**Knowledge**
+- Servicios principales: Litografía, diseño gráfico, papelería comercial, artículos publicitarios
+- Tecnologías: Última generación e inteligencia artificial
+- Contacto principal: Marco Antonio Aguilar Agredo, teléfono 317 331 4113
+- Eslogan: "Tenemos la solución a tus necesidades publicitarias"
+
+**Instrucciones específicas**
+
+El sitio web debe:
+
+1. Estructurarse en 7 secciones principales:
+- Inicio
+- Servicios
+- Portafolio
+- Nosotros
+- Cotizaciones
+- Contacto
+- Asistente Virtual
+
+2. Características de diseño:
+- Paleta de colores vivos
+- Tipografía moderna y clara
+- Diseño responsive
+- Íconos personalizados
+- Modularidad para futuras actualizaciones
+
+3. Elementos clave en cada sección:
+- Inicio: Eslogan prominente, imagen principal de productos, botón WhatsApp
+- Servicios: Fichas visuales por categoría con imagen, descripción y botón cotización
+- Portafolio: Galería de trabajos, testimonios, ejemplos antes/después
+- Nosotros: Historia, misión, visión, valores, datos del fundador
+- Cotizaciones: Formulario completo con campos específicos
+- Contacto: Formulario, mapa, redes sociales
+- Asistente Virtual: Chatbot con mensaje inicial de bienvenida
+
+4. Requisitos de contenido:
+- Mostrar variedad de servicios (litografía, artículos publicitarios)
+- Integrar redes sociales (Facebook, Instagram, TikTok)
+- Incluir certificado Cámara de Comercio
+- Facilitar cotización y contacto inmediato
+
+5. Consideraciones emocionales:
+- Transmitir confianza y profesionalismo
+- Lenguaje cercano y directo
+- Mostrar capacidad de solución visual
+- Destacar compromiso con calidad e innovación
+
+El sitio web debe ser una herramienta de conversión que comunique la esencia de Lito Impresores JM: creatividad, tecnología y soluciones personalizadas.
